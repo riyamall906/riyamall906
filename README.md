@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/riyamall906"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/riya-mall-48564032a"><img src="https://img.shields.io/badge/LinkedIn-C59BFF?style=for-the-badge&logo=linkedin&logoColor=07050C" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/riya-mall-48564032a"><img src="https://img.shields.io/badge/LinkedIn-C59BFF?style=for-the-badge" alt="LinkedIn" /></a>
 
 <br/><br/>
 
@@ -167,18 +167,20 @@ Learning frontend development and building projects with React.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=riyamall906&show_icons=true&theme=midnight-purple&hide_border=true" width="49%" alt="Riya's GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyamall906&layout=compact&theme=midnight-purple&hide_border=true" width="49%" alt="Most used languages" />
+<a href="https://github.com/riyamall906"><img src="https://img.shields.io/github/followers/riyamall906?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=A66CCD&labelColor=07050C" alt="GitHub followers" /></a>
+<a href="https://github.com/riyamall906/DSSAM"><img src="https://img.shields.io/github/stars/riyamall906/DSSAM?style=for-the-badge&logo=github&logoColor=white&label=DSSAM+STARS&color=C59BFF&labelColor=07050C" alt="DSSAM stars" /></a>
+<a href="https://github.com/riyamall906/DSSAM/commits"><img src="https://img.shields.io/github/last-commit/riyamall906/DSSAM?style=for-the-badge&label=LAST+COMMIT&color=A66CCD&labelColor=07050C" alt="DSSAM last commit" /></a>
+
+<!--
+  OPTIONAL: stats cards. The public github-readme-stats.vercel.app instance is
+  unreliable, so deploy your own copy on Vercel, replace YOUR-APP with your
+  fixed production domain, then remove the comment markers around this block.
 
 <br/><br/>
 
-<h3>RIYA'S CONTRIBUTION TRAIL</h3>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=riyamall906&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution graph" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=riyamall906&theme=midnight-purple&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+<img src="https://YOUR-APP.vercel.app/api?username=riyamall906&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=21600" width="49%" alt="Riya's GitHub statistics" />
+<img src="https://YOUR-APP.vercel.app/api/top-langs/?username=riyamall906&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=21600" width="49%" alt="Most used languages" />
+-->
 
 </div>
 
@@ -200,7 +202,7 @@ Learning frontend development and building projects with React.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/riya-mall-48564032a"><img src="https://img.shields.io/badge/LINKEDIN-07050C?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/riya-mall-48564032a"><img src="https://img.shields.io/badge/LINKEDIN-07050C?style=for-the-badge" alt="LinkedIn" /></a>
 
 <a href="https://github.com/riyamall906"><img src="https://img.shields.io/badge/GITHUB-A66CCD?style=for-the-badge&logo=github" alt="GitHub" /></a>
 
