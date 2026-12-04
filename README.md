@@ -163,24 +163,18 @@ Learning frontend development and building projects with React.
 
 ---
 
-## 05. github activity
+## 05. github telemetry
 
 <div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=riyamall906&show_icons=true&theme=github_dark&bg_color=151b23&border_color=262c36&border_radius=12&title_color=58a6ff&icon_color=f97316&text_color=c9d1d9" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=riyamall906&layout=compact&langs_count=6&theme=github_dark&bg_color=151b23&border_color=262c36&border_radius=12&title_color=58a6ff&text_color=c9d1d9" width="49%" alt="Most used languages" />
+
+<br/><br/>
 
 <a href="https://github.com/riyamall906"><img src="https://img.shields.io/github/followers/riyamall906?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=A66CCD&labelColor=07050C" alt="GitHub followers" /></a>
 <a href="https://github.com/riyamall906/DSSAM"><img src="https://img.shields.io/github/stars/riyamall906/DSSAM?style=for-the-badge&logo=github&logoColor=white&label=DSSAM+STARS&color=C59BFF&labelColor=07050C" alt="DSSAM stars" /></a>
 <a href="https://github.com/riyamall906/DSSAM/commits"><img src="https://img.shields.io/github/last-commit/riyamall906/DSSAM?style=for-the-badge&label=LAST+COMMIT&color=A66CCD&labelColor=07050C" alt="DSSAM last commit" /></a>
-
-<!--
-  OPTIONAL: stats cards. The public github-readme-stats.vercel.app instance is
-  unreliable, so deploy your own copy on Vercel, replace YOUR-APP with your
-  fixed production domain, then remove the comment markers around this block.
-
-<br/><br/>
-
-<img src="https://YOUR-APP.vercel.app/api?username=riyamall906&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=21600" width="49%" alt="Riya's GitHub statistics" />
-<img src="https://YOUR-APP.vercel.app/api/top-langs/?username=riyamall906&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=21600" width="49%" alt="Most used languages" />
--->
 
 </div>
 
